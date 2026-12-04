@@ -1,5 +1,7 @@
 # gesture-recognition-kit
 
+[![ci](https://github.com/andrew-myers-collab/gesture-recognition-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/gesture-recognition-kit/actions/workflows/ci.yml)
+
 Small accelerometer activity classifiers are often built with heavy libraries and checked with one accuracy number, so nobody can see which classes get confused or whether the same person was in both the train and the test set. This kit cuts 3-axis accelerometer traces into fixed windows, computes 22 stated features, trains a k-nearest-neighbor model and a decision tree with the Python standard library only, and prints a confusion matrix report with per-class metrics. It is a teaching and prototyping kit. It is not fit for medical, fall-detection, or safety use.
 
 ## Quick start
